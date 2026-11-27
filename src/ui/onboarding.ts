@@ -96,7 +96,7 @@ export function questCard(s: SaveData): string {
   const done = q.done(s);
   const n = s.quests.length;
   return `<div class="card quest ${done ? 'done' : ''}">
-    <div class="statline"><h3 style="margin:0">📜 ${tr('新手任務', 'Starter Quest')} ${n + 1}/${QUESTS.length}</h3><span class="reward">🪙 ${q.reward}</span></div>
+    <div class="statline"><h2 style="margin:0;font-size:1.17em">📜 ${tr('新手任務', 'Starter Quest')} ${n + 1}/${QUESTS.length}</h2><span class="reward">🪙 ${q.reward}</span></div>
     <div class="qname">${done ? '✅ ' : ''}${q.name}</div>
     <small>${q.desc}</small>
     ${done ? `<button class="primary" data-act="claim" style="width:100%;margin-top:8px">${tr('領取獎勵', 'Claim reward')}</button>` : ''}
